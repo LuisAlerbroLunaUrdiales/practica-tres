@@ -1,0 +1,44 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: white;
+    margin: 0;
+    padding: 0;
+}
+
+article {
+    width: 80%;
+    margin: 30px auto;
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0px 0px 10px rgba(0,0,0,0.2);
+}
+
+section {
+    margin-bottom: 25px;
+    padding: 15px;
+    background-color: white;
+    border-left: 5px solid blue;
+    border-radius: 5px;
+}
+
+h1 {
+    text-align: center;
+    color: blue;
+}
+
+ul li, 
+ol li {
+    margin: 8px 0;
+}
+
+dt {
+    font-weight: bold;
+    color: blue;
+    margin-top: 10px;
+}
+
+dd {
+    margin-left: 20px;
+    margin-bottom: 10px;
+}
